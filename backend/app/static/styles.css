@@ -1,0 +1,53 @@
+/* Общие стили таблицы */
+.table-wrap { overflow-x: auto; margin-top: 12px; }
+#requests-table { width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; }
+#requests-table th, #requests-table td { border: 1px solid #e0e0e0; padding: 8px 10px; text-align: left; font-size: 14px; }
+#requests-table thead th { background: #f5f5f5; }
+
+/* Статус */
+.status-pill {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: white;
+  font-weight: 600;
+  min-width: 72px;
+  text-align: center;
+}
+
+/* Цвета статусов */
+.status-overdue { background: #d9534f; } /* красный */
+.status-today   { background: #f0ad4e; } /* желтый/orange */
+.status-ok      { background: #5cb85c; } /* зелёный */
+.status-none    { background: #6c757d; } /* серый */
+
+/* Пагинация и кнопки */
+.pagination { margin-top: 12px; display:flex; align-items:center; gap:12px; }
+.nav { padding: 6px 10px; border-radius:6px; border:1px solid #ccc; background:#fff; cursor:pointer; }
+.nav:disabled { opacity: 0.5; cursor: default; }
+
+/* Контролы */
+.controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:10px; }
+.controls input, .controls select { padding:6px 8px; border:1px solid #ccc; border-radius:4px; }
+.btn { padding:6px 10px; border-radius:4px; cursor:pointer; border:1px solid #2a8; background:#2a8; color:#fff; }
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 1px solid #2a8;
+  background: #2a8;
+  color: #fff;
+}
+
+/* Специальная кнопка Импорта */
+.btn-import {
+  background: #0066cc;
+  border: 1px solid #004999;
+  color: #fff;
+}
+
+
+/* Мелкие правки */
+.btn-action { margin-right:6px; padding:4px 8px; border-radius:4px; cursor:pointer; border:1px solid #888; background:#fff; }

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="controls">
+    <input id="filter-q" placeholder="Поиск: ФИО, № или название" />
+    <select id="filter-category">
+      <option value="">Все категории</option>
+      <option>Тематические</option>
+      <option>Социально-правовые</option>
+    </select>
+    <button id="btn-filter">Фильтровать</button>
+    <button id="btn-refresh">Обновить</button>
+    <button id="btn-add">Добавить</button>
+    <button id="btn-import" class="btn">Импорт Excel</button>
+    <span id="import-result" style="margin-left:10px;color:#333"></span>
+  </div>
+
+  <div class="table-wrap">
+    <table id="requests-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Дата</th>
+          <th>ФИО</th>
+          <th>Краткое</th>
+          <th>Исполнитель</th>
+          <th>Справок</th>
+          <th>Дел</th>
+          <th>Дата исп.</th>
+          <th>Статус</th>
+          <th>Категория</th>
+          <th>Действия</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="pagination">
+    <button id="btn-prev" class="nav" disabled>⬅ Назад</button>
+    <span id="page-info">Страница 1</span>
+    <button id="btn-next" class="nav" disabled>Вперед ➡</button>
+  </div>
+
+  <script>
+    // Page will use /static/app.js for functionality; keep inline fallback if needed.
+  </script>
+{% endblock %}

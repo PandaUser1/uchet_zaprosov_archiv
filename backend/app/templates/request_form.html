@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="form-card">
+    <h2>Добавить запрос</h2>
+    <form id="request-form">
+      <label>Категория
+        <select name="category">
+          <option>Тематические</option>
+          <option>Социально-правовые</option>
+        </select>
+      </label>
+      <label>Дата запроса
+        <input type="date" name="request_date" />
+      </label>
+      <label>Входящий номер
+        <input type="text" name="incoming_number" />
+      </label>
+      <label>ФИО
+        <input type="text" name="fio" />
+      </label>
+      <label>Краткое наименование
+        <input type="text" name="short_title" />
+      </label>
+      <label>Исполнитель
+        <input type="text" name="executor" />
+      </label>
+      <label>Кол-во справок
+        <input type="number" name="ref_count" value="0" min="0" />
+      </label>
+      <label>Кол-во дел
+        <input type="number" name="case_count" value="0" min="0" />
+      </label>
+      <label>Дата исполнения
+        <input type="date" name="exec_date" />
+      </label>
+      <label>Примечания
+        <textarea name="notes"></textarea>
+      </label>
+
+      <div class="buttons">
+        <button type="submit">Сохранить</button>
+        <button type="button" id="btn-cancel">Отмена</button>
+      </div>
+
+      <div id="message" class="message"></div>
+    </form>
+  </div>
+{% endblock %}
